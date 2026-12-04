@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T10:33:05.346782",
+  "last_updated": "2026-12-04T19:38:12.618235",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
   "total_jobs": 86,
   "jobs": [
@@ -147,17 +147,6 @@
       "scraped_date": "2026-12-04"
     },
     {
-      "title": "UKSSSC Constable Various Post Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/uksssc-police-constable-2026/",
-      "notification_date": null,
-      "application_start": "2026-11-25",
-      "application_end": "2026-12-25",
-      "posts": 1694,
-      "status": "open",
-      "days_left": 21,
-      "scraped_date": "2026-12-04"
-    },
-    {
       "title": "PSPCL Lineman Apprentice Recruitment 2026",
       "url": "https://sarkariresult.com.cm/pspcl-lineman-apprentice-2026/",
       "notification_date": null,
@@ -191,6 +180,28 @@
       "scraped_date": "2026-12-04"
     },
     {
+      "title": "UP Police SI Recruitment 2026",
+      "url": "https://sarkariresult.com.cm/up-police-si-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-05",
+      "application_end": "2027-01-04",
+      "posts": 1668,
+      "status": "upcoming",
+      "days_left": 31,
+      "scraped_date": "2026-12-04"
+    },
+    {
+      "title": "UKSSSC Constable Various Post Recruitment 2026",
+      "url": "https://sarkariresult.com.cm/uksssc-police-constable-2026/",
+      "notification_date": null,
+      "application_start": "2026-12-08",
+      "application_end": "2026-12-30",
+      "posts": 1694,
+      "status": "upcoming",
+      "days_left": 26,
+      "scraped_date": "2026-12-04"
+    },
+    {
       "title": "UKSSSC Draughtsman & Other Post Recruitment 2026",
       "url": "https://sarkariresult.com.cm/uksssc-draughtsman-other-post-2026/",
       "notification_date": null,
@@ -199,6 +210,17 @@
       "posts": 186,
       "status": "upcoming",
       "days_left": 34,
+      "scraped_date": "2026-12-04"
+    },
+    {
+      "title": "National Seeds NSCL Various Post Recruitment 2026",
+      "url": "https://sarkariresult.com.cm/nscl-national-seeds-2026/",
+      "notification_date": null,
+      "application_start": "2026-12-09",
+      "application_end": "2027-01-08",
+      "posts": 177,
+      "status": "upcoming",
+      "days_left": 35,
       "scraped_date": "2026-12-04"
     },
     {
@@ -796,17 +818,6 @@
       "scraped_date": "2026-12-04"
     },
     {
-      "title": "HP High Court Shimla Recruitment 2024",
-      "url": "https://sarkariresult.com.cm/hp-high-court-shimla-various-post-online-form-2024/",
-      "notification_date": "2024-11-30",
-      "application_start": "2024-11-30",
-      "application_end": "2024-12-31",
-      "posts": 187,
-      "status": "old",
-      "days_left": -703,
-      "scraped_date": "2026-12-04"
-    },
-    {
       "title": "CGPSC State Service Exam SSE Recruitment 2024",
       "url": "https://sarkariresult.com.cm/cgpsc-state-service-exam-sse-recruitment-2024/",
       "notification_date": null,
@@ -934,17 +945,6 @@
       "application_start": null,
       "application_end": null,
       "posts": 183,
-      "status": "unknown",
-      "days_left": null,
-      "scraped_date": "2026-12-04"
-    },
-    {
-      "title": "Central Bank of India Specialist Officer (SO) Online Form 2024",
-      "url": "https://sarkariresult.com.cm/central-bank-of-india-specialist-officer-so-recruitment-2024/",
-      "notification_date": null,
-      "application_start": null,
-      "application_end": null,
-      "posts": 253,
       "status": "unknown",
       "days_left": null,
       "scraped_date": "2026-12-04"
