@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T02:18:38.895658",
+  "last_updated": "2026-12-05T11:35:44.969634",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
   "total_jobs": 86,
   "jobs": [
@@ -103,17 +103,6 @@
       "scraped_date": "2026-12-05"
     },
     {
-      "title": "CCL Central Coalfields Apprentice Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/ccl-apprentice-2026/",
-      "notification_date": null,
-      "application_start": "2026-12-02",
-      "application_end": "2026-12-22",
-      "posts": 1181,
-      "status": "open",
-      "days_left": 17,
-      "scraped_date": "2026-12-05"
-    },
-    {
       "title": "UPSC CDS-I Recruitment 2027",
       "url": "https://sarkariresult.com.cm/upsc-cds-i-2027/",
       "notification_date": null,
@@ -131,6 +120,17 @@
       "application_start": "2026-12-02",
       "application_end": "2026-12-22",
       "posts": 394,
+      "status": "open",
+      "days_left": 17,
+      "scraped_date": "2026-12-05"
+    },
+    {
+      "title": "CCL Central Coalfields Apprentice Recruitment 2026",
+      "url": "https://sarkariresult.com.cm/ccl-apprentice-2026/",
+      "notification_date": null,
+      "application_start": "2026-12-02",
+      "application_end": "2026-12-22",
+      "posts": 1181,
       "status": "open",
       "days_left": 17,
       "scraped_date": "2026-12-05"
@@ -254,39 +254,6 @@
       "posts": 1265,
       "status": "old",
       "days_left": -10,
-      "scraped_date": "2026-12-05"
-    },
-    {
-      "title": "UPSC 13/2026 Various Posts Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/upsc-13-2026-various-posts-2026/",
-      "notification_date": null,
-      "application_start": "2026-11-14",
-      "application_end": "2026-11-14",
-      "posts": 13,
-      "status": "old",
-      "days_left": -21,
-      "scraped_date": "2026-12-05"
-    },
-    {
-      "title": "Railway RRB Isolated Categories Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/rrb-isolated-categories-2026/",
-      "notification_date": null,
-      "application_start": "2026-11-05",
-      "application_end": "2026-11-05",
-      "posts": 191,
-      "status": "old",
-      "days_left": -30,
-      "scraped_date": "2026-12-05"
-    },
-    {
-      "title": "UPPSC Various Posts Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/uppsc-various-posts-2026/",
-      "notification_date": null,
-      "application_start": "2026-11-04",
-      "application_end": "2026-11-04",
-      "posts": 25,
-      "status": "old",
-      "days_left": -31,
       "scraped_date": "2026-12-05"
     },
     {
@@ -818,6 +785,17 @@
       "scraped_date": "2026-12-05"
     },
     {
+      "title": "HP High Court Shimla Recruitment 2024",
+      "url": "https://sarkariresult.com.cm/hp-high-court-shimla-various-post-online-form-2024/",
+      "notification_date": "2024-11-30",
+      "application_start": "2024-11-30",
+      "application_end": "2024-12-31",
+      "posts": 187,
+      "status": "old",
+      "days_left": -704,
+      "scraped_date": "2026-12-05"
+    },
+    {
       "title": "CGPSC State Service Exam SSE Recruitment 2024",
       "url": "https://sarkariresult.com.cm/cgpsc-state-service-exam-sse-recruitment-2024/",
       "notification_date": null,
@@ -945,6 +923,28 @@
       "application_start": null,
       "application_end": null,
       "posts": 183,
+      "status": "unknown",
+      "days_left": null,
+      "scraped_date": "2026-12-05"
+    },
+    {
+      "title": "Central Bank of India Specialist Officer (SO) Online Form 2024",
+      "url": "https://sarkariresult.com.cm/central-bank-of-india-specialist-officer-so-recruitment-2024/",
+      "notification_date": null,
+      "application_start": null,
+      "application_end": null,
+      "posts": 253,
+      "status": "unknown",
+      "days_left": null,
+      "scraped_date": "2026-12-05"
+    },
+    {
+      "title": "Rajasthan Safai Karamchari Recruitment 2024",
+      "url": "https://sarkariresult.com.cm/rajasthan-safai-karamchari-recruitment-2024/",
+      "notification_date": null,
+      "application_start": null,
+      "application_end": null,
+      "posts": 23820,
       "status": "unknown",
       "days_left": null,
       "scraped_date": "2026-12-05"
