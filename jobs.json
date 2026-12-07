@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-07T01:01:21.653609",
+  "last_updated": "2026-12-07T11:06:21.773802",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
-  "total_jobs": 86,
+  "total_jobs": 87,
   "jobs": [
     {
       "title": "SBI Specialist Officer SCO Recruitment 2026",
@@ -81,6 +81,17 @@
       "scraped_date": "2026-12-07"
     },
     {
+      "title": "IOCL Panipath Refinary Apprentice Recruitment 2026",
+      "url": "https://sarkariresult.com.cm/iocl-panipath-refinary-apprentice-2026/",
+      "notification_date": null,
+      "application_start": "2026-12-04",
+      "application_end": "2026-12-20",
+      "posts": 324,
+      "status": "open",
+      "days_left": 13,
+      "scraped_date": "2026-12-07"
+    },
+    {
       "title": "Coconut Development Board Various Post Recruitment 2026",
       "url": "https://sarkariresult.com.cm/coconut-development-various-post-2026/",
       "notification_date": null,
@@ -92,23 +103,23 @@
       "scraped_date": "2026-12-07"
     },
     {
-      "title": "UPSC CDS-I Recruitment 2027",
-      "url": "https://sarkariresult.com.cm/upsc-cds-i-2027/",
-      "notification_date": null,
-      "application_start": "2026-12-02",
-      "application_end": "2026-12-22",
-      "posts": 451,
-      "status": "open",
-      "days_left": 15,
-      "scraped_date": "2026-12-07"
-    },
-    {
       "title": "UPSC NDA / NA-I Recruitment 2027",
       "url": "https://sarkariresult.com.cm/upsc-nda-na-i-2027/",
       "notification_date": null,
       "application_start": "2026-12-02",
       "application_end": "2026-12-22",
       "posts": 394,
+      "status": "open",
+      "days_left": 15,
+      "scraped_date": "2026-12-07"
+    },
+    {
+      "title": "UPSC CDS-I Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/upsc-cds-i-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-02",
+      "application_end": "2026-12-22",
+      "posts": 451,
       "status": "open",
       "days_left": 15,
       "scraped_date": "2026-12-07"
@@ -243,17 +254,6 @@
       "posts": 1265,
       "status": "old",
       "days_left": -12,
-      "scraped_date": "2026-12-07"
-    },
-    {
-      "title": "Bihar Vidhan Sabha Junior Secretariat Assistant JSA Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/bihar-vidhan-sabha-junior-secretariat-assistant-jsa-2026/",
-      "notification_date": null,
-      "application_start": "2026-11-07",
-      "application_end": "2026-11-07",
-      "posts": 15,
-      "status": "old",
-      "days_left": -30,
       "scraped_date": "2026-12-07"
     },
     {
@@ -945,6 +945,17 @@
       "application_start": null,
       "application_end": null,
       "posts": 23820,
+      "status": "unknown",
+      "days_left": null,
+      "scraped_date": "2026-12-07"
+    },
+    {
+      "title": "Indian Navy 10+2 -B.Tech Cadet Entry July 2025 Online Form",
+      "url": "https://sarkariresult.com.cm/indian-navy-102-b-tech-cadet-entry-july-2025/",
+      "notification_date": null,
+      "application_start": null,
+      "application_end": null,
+      "posts": 36,
       "status": "unknown",
       "days_left": null,
       "scraped_date": "2026-12-07"
