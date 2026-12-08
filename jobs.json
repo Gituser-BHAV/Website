@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-08T01:28:53.350940",
+  "last_updated": "2026-12-08T12:54:40.244553",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
-  "total_jobs": 87,
+  "total_jobs": 86,
   "jobs": [
     {
       "title": "SBI Specialist Officer SCO Recruitment 2026",
@@ -239,21 +239,10 @@
       "url": "https://sarkariresult.com.cm/upsssc-inter-12th-level-2026/",
       "notification_date": null,
       "application_start": "2026-11-10",
-      "application_end": "2026-12-01",
+      "application_end": "2026-11-10",
       "posts": 1784,
       "status": "old",
-      "days_left": -7,
-      "scraped_date": "2026-12-08"
-    },
-    {
-      "title": "Railway RRB Station Master Correction / Edit Form 2026",
-      "url": "https://sarkariresult.com.cm/railway-rrb-station-master-2026/",
-      "notification_date": null,
-      "application_start": "2026-10-27",
-      "application_end": "2026-11-25",
-      "posts": 1265,
-      "status": "old",
-      "days_left": -13,
+      "days_left": -28,
       "scraped_date": "2026-12-08"
     },
     {
