@@ -1,19 +1,8 @@
 {
-  "last_updated": "2026-12-10T01:20:12.795027",
+  "last_updated": "2026-12-10T16:29:54.836500",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
   "total_jobs": 86,
   "jobs": [
-    {
-      "title": "SBI Specialist Officer SCO Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/sbi-specialist-officer-sco-2026/",
-      "notification_date": null,
-      "application_start": "2026-11-20",
-      "application_end": "2026-12-10",
-      "posts": 20,
-      "status": "critical",
-      "days_left": 0,
-      "scraped_date": "2026-12-10"
-    },
     {
       "title": "Railway RRC NR Apprentice Recruitment 2026",
       "url": "https://sarkariresult.com.cm/railway-rrc-nr-apprentice-2026/",
@@ -224,6 +213,17 @@
       "scraped_date": "2026-12-10"
     },
     {
+      "title": "UP Police Constable Recruitment 2026",
+      "url": "https://sarkariresult.com.cm/up-police-constable-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-11",
+      "application_end": "2027-01-10",
+      "posts": 2954,
+      "status": "upcoming",
+      "days_left": 31,
+      "scraped_date": "2026-12-10"
+    },
+    {
       "title": "BPSC Agriculture Various Post Recruitment 2026",
       "url": "https://sarkariresult.com.cm/bpsc-agriculture-various-post-2026/",
       "notification_date": null,
@@ -243,6 +243,17 @@
       "posts": 4,
       "status": "upcoming",
       "days_left": 43,
+      "scraped_date": "2026-12-10"
+    },
+    {
+      "title": "SBI Specialist Officer SCO Recruitment 2026",
+      "url": "https://sarkariresult.com.cm/sbi-specialist-officer-sco-2026/",
+      "notification_date": null,
+      "application_start": "2026-11-20",
+      "application_end": "2026-11-20",
+      "posts": 20,
+      "status": "old",
+      "days_left": -20,
       "scraped_date": "2026-12-10"
     },
     {
@@ -934,17 +945,6 @@
       "application_start": null,
       "application_end": null,
       "posts": 23820,
-      "status": "unknown",
-      "days_left": null,
-      "scraped_date": "2026-12-10"
-    },
-    {
-      "title": "Indian Navy 10+2 -B.Tech Cadet Entry July 2025 Online Form",
-      "url": "https://sarkariresult.com.cm/indian-navy-102-b-tech-cadet-entry-july-2025/",
-      "notification_date": null,
-      "application_start": null,
-      "application_end": null,
-      "posts": 36,
       "status": "unknown",
       "days_left": null,
       "scraped_date": "2026-12-10"
