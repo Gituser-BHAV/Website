@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T02:14:21.652646",
+  "last_updated": "2026-12-12T17:49:49.389009",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
   "total_jobs": 86,
   "jobs": [
@@ -180,6 +180,17 @@
       "scraped_date": "2026-12-12"
     },
     {
+      "title": "Rajasthan REET Recruitment 2024",
+      "url": "https://sarkariresult.com.cm/reet-recruitment-2024/",
+      "notification_date": "2024-11-25",
+      "application_start": "2024-11-01",
+      "application_end": null,
+      "posts": null,
+      "status": "open",
+      "days_left": null,
+      "scraped_date": "2026-12-12"
+    },
+    {
       "title": "BPSC Agriculture Various Post Recruitment 2026",
       "url": "https://sarkariresult.com.cm/bpsc-agriculture-various-post-2026/",
       "notification_date": null,
@@ -210,50 +221,6 @@
       "posts": 2,
       "status": "upcoming",
       "days_left": 41,
-      "scraped_date": "2026-12-12"
-    },
-    {
-      "title": "Exim Bank Management Trainee, Manager Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/exim-bank-mt-manager-2026/",
-      "notification_date": null,
-      "application_start": "2026-11-27",
-      "application_end": "2026-11-27",
-      "posts": 120,
-      "status": "old",
-      "days_left": -15,
-      "scraped_date": "2026-12-12"
-    },
-    {
-      "title": "SIDBI Bank Grade A & B Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/sidbi-bank-grade-a-b-2026/",
-      "notification_date": null,
-      "application_start": "2026-11-21",
-      "application_end": "2026-11-21",
-      "posts": 68,
-      "status": "old",
-      "days_left": -21,
-      "scraped_date": "2026-12-12"
-    },
-    {
-      "title": "DSSSB MTS & JE Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/dsssb-mts-je-2026/",
-      "notification_date": null,
-      "application_start": "2026-11-12",
-      "application_end": "2026-11-12",
-      "posts": 1260,
-      "status": "old",
-      "days_left": -30,
-      "scraped_date": "2026-12-12"
-    },
-    {
-      "title": "Railway RRC NR Apprentice Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/railway-rrc-nr-apprentice-2026/",
-      "notification_date": null,
-      "application_start": "2026-11-11",
-      "application_end": "2026-11-11",
-      "posts": 4651,
-      "status": "old",
-      "days_left": -31,
       "scraped_date": "2026-12-12"
     },
     {
@@ -945,6 +912,39 @@
       "application_start": null,
       "application_end": null,
       "posts": 23820,
+      "status": "unknown",
+      "days_left": null,
+      "scraped_date": "2026-12-12"
+    },
+    {
+      "title": "Indian Navy 10+2 -B.Tech Cadet Entry July 2025 Online Form",
+      "url": "https://sarkariresult.com.cm/indian-navy-102-b-tech-cadet-entry-july-2025/",
+      "notification_date": null,
+      "application_start": null,
+      "application_end": null,
+      "posts": 36,
+      "status": "unknown",
+      "days_left": null,
+      "scraped_date": "2026-12-12"
+    },
+    {
+      "title": "GAIL Senior Engineer & Officer Posts Online Form 2024",
+      "url": "https://sarkariresult.com.cm/gail-senior-engineer-officer-posts-recruitment-2024/",
+      "notification_date": null,
+      "application_start": null,
+      "application_end": null,
+      "posts": 261,
+      "status": "unknown",
+      "days_left": null,
+      "scraped_date": "2026-12-12"
+    },
+    {
+      "title": "Haryana Teacher Eligibility Test HTET Online Form 2024",
+      "url": "https://sarkariresult.com.cm/haryana-htet-online-form-2024/",
+      "notification_date": null,
+      "application_start": null,
+      "application_end": null,
+      "posts": null,
       "status": "unknown",
       "days_left": null,
       "scraped_date": "2026-12-12"
