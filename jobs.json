@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T04:58:14.594267",
+  "last_updated": "2026-12-16T15:54:06.330742",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
   "total_jobs": 87,
   "jobs": [
@@ -111,6 +111,17 @@
       "posts": 1694,
       "status": "open",
       "days_left": 14,
+      "scraped_date": "2026-12-16"
+    },
+    {
+      "title": "Bank of Maharashtra Generalist Officer Recruitment 2026",
+      "url": "https://sarkariresult.com.cm/bank-of-maharashtra-generalist-officer-2026/",
+      "notification_date": null,
+      "application_start": "2026-12-16",
+      "application_end": "2026-12-31",
+      "posts": 500,
+      "status": "open",
+      "days_left": 15,
       "scraped_date": "2026-12-16"
     },
     {
@@ -945,17 +956,6 @@
       "application_start": null,
       "application_end": null,
       "posts": 36,
-      "status": "unknown",
-      "days_left": null,
-      "scraped_date": "2026-12-16"
-    },
-    {
-      "title": "GAIL Senior Engineer & Officer Posts Online Form 2024",
-      "url": "https://sarkariresult.com.cm/gail-senior-engineer-officer-posts-recruitment-2024/",
-      "notification_date": null,
-      "application_start": null,
-      "application_end": null,
-      "posts": 261,
       "status": "unknown",
       "days_left": null,
       "scraped_date": "2026-12-16"
