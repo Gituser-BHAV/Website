@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-18T01:16:31.977263",
+  "last_updated": "2026-12-18T07:51:45.616019",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
-  "total_jobs": 87,
+  "total_jobs": 86,
   "jobs": [
     {
       "title": "Exim Bank Management Trainee, Manager Recruitment 2026",
@@ -202,6 +202,17 @@
       "scraped_date": "2026-12-18"
     },
     {
+      "title": "UP Police SI Confidential ASI Clerk, Accounts Recruitment 2026",
+      "url": "https://sarkariresult.com.cm/up-police-si-confidential-asi-clerk-asi-accounts-dec-2026/",
+      "notification_date": null,
+      "application_start": "2026-12-18",
+      "application_end": "2027-01-17",
+      "posts": 151,
+      "status": "open",
+      "days_left": 30,
+      "scraped_date": "2026-12-18"
+    },
+    {
       "title": "KSSSCI Non-Teaching Recruitment 2025",
       "url": "https://sarkariresult.com.cm/ksssci-non-teaching-online-form-2024-apply-now/",
       "notification_date": "2024-12-24",
@@ -254,17 +265,6 @@
       "posts": 1393,
       "status": "old",
       "days_left": -30,
-      "scraped_date": "2026-12-18"
-    },
-    {
-      "title": "RSSB Junior Engineer Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/rssb-junior-engineer-2026/",
-      "notification_date": null,
-      "application_start": "2026-08-16",
-      "application_end": "2026-08-16",
-      "posts": 1909,
-      "status": "old",
-      "days_left": -124,
       "scraped_date": "2026-12-18"
     },
     {
@@ -945,17 +945,6 @@
       "application_start": null,
       "application_end": null,
       "posts": 23820,
-      "status": "unknown",
-      "days_left": null,
-      "scraped_date": "2026-12-18"
-    },
-    {
-      "title": "Indian Navy 10+2 -B.Tech Cadet Entry July 2025 Online Form",
-      "url": "https://sarkariresult.com.cm/indian-navy-102-b-tech-cadet-entry-july-2025/",
-      "notification_date": null,
-      "application_start": null,
-      "application_end": null,
-      "posts": 36,
       "status": "unknown",
       "days_left": null,
       "scraped_date": "2026-12-18"
