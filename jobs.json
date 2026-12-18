@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T07:51:45.616019",
+  "last_updated": "2026-12-18T14:45:36.022516",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
   "total_jobs": 86,
   "jobs": [
@@ -873,6 +873,17 @@
       "scraped_date": "2026-12-18"
     },
     {
+      "title": "Railway RRB Group D Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/rrb-group-d-2027/",
+      "notification_date": null,
+      "application_start": null,
+      "application_end": "2027-01-01",
+      "posts": 35600,
+      "status": "unknown",
+      "days_left": 14,
+      "scraped_date": "2026-12-18"
+    },
+    {
       "title": "UPSSSC OTR One Time Registration 2026",
       "url": "https://sarkariresult.com.cm/upsssc-otr-2026/",
       "notification_date": null,
@@ -934,17 +945,6 @@
       "application_start": null,
       "application_end": null,
       "posts": 253,
-      "status": "unknown",
-      "days_left": null,
-      "scraped_date": "2026-12-18"
-    },
-    {
-      "title": "Rajasthan Safai Karamchari Recruitment 2024",
-      "url": "https://sarkariresult.com.cm/rajasthan-safai-karamchari-recruitment-2024/",
-      "notification_date": null,
-      "application_start": null,
-      "application_end": null,
-      "posts": 23820,
       "status": "unknown",
       "days_left": null,
       "scraped_date": "2026-12-18"
