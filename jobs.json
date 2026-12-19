@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-19T04:14:41.032205",
+  "last_updated": "2026-12-19T10:30:38.188818",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
-  "total_jobs": 86,
+  "total_jobs": 87,
   "jobs": [
     {
       "title": "Exim Bank Management Trainee, Manager Recruitment 2026",
@@ -945,6 +945,17 @@
       "application_start": null,
       "application_end": null,
       "posts": 253,
+      "status": "unknown",
+      "days_left": null,
+      "scraped_date": "2026-12-19"
+    },
+    {
+      "title": "Rajasthan Safai Karamchari Recruitment 2024",
+      "url": "https://sarkariresult.com.cm/rajasthan-safai-karamchari-recruitment-2024/",
+      "notification_date": null,
+      "application_start": null,
+      "application_end": null,
+      "posts": 23820,
       "status": "unknown",
       "days_left": null,
       "scraped_date": "2026-12-19"
