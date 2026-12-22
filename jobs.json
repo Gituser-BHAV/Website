@@ -1,41 +1,8 @@
 {
-  "last_updated": "2026-12-22T03:05:11.165018",
+  "last_updated": "2026-12-22T11:05:13.709913",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
-  "total_jobs": 88,
+  "total_jobs": 89,
   "jobs": [
-    {
-      "title": "UPSC NDA / NA-I Recruitment 2027",
-      "url": "https://sarkariresult.com.cm/upsc-nda-na-i-2027/",
-      "notification_date": null,
-      "application_start": "2026-12-02",
-      "application_end": "2026-12-22",
-      "posts": 394,
-      "status": "critical",
-      "days_left": 0,
-      "scraped_date": "2026-12-22"
-    },
-    {
-      "title": "UPSC CDS-I Recruitment 2027",
-      "url": "https://sarkariresult.com.cm/upsc-cds-i-2027/",
-      "notification_date": null,
-      "application_start": "2026-12-02",
-      "application_end": "2026-12-22",
-      "posts": 451,
-      "status": "critical",
-      "days_left": 0,
-      "scraped_date": "2026-12-22"
-    },
-    {
-      "title": "CCL Central Coalfields Apprentice Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/ccl-apprentice-2026/",
-      "notification_date": null,
-      "application_start": "2026-12-02",
-      "application_end": "2026-12-22",
-      "posts": 1181,
-      "status": "critical",
-      "days_left": 0,
-      "scraped_date": "2026-12-22"
-    },
     {
       "title": "RBI Bank Officer Grade-A Recruitment 2026",
       "url": "https://sarkariresult.com.cm/rbi-officer-grade-a-2026/",
@@ -213,6 +180,28 @@
       "scraped_date": "2026-12-22"
     },
     {
+      "title": "Rajasthan REET Recruitment 2024",
+      "url": "https://sarkariresult.com.cm/reet-recruitment-2024/",
+      "notification_date": "2024-11-25",
+      "application_start": "2024-11-01",
+      "application_end": null,
+      "posts": null,
+      "status": "open",
+      "days_left": null,
+      "scraped_date": "2026-12-22"
+    },
+    {
+      "title": "NABARD Assistant Manager Grade-A Recruitment 2026",
+      "url": "https://sarkariresult.com.cm/nabard-assistant-manager-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-23",
+      "application_end": "2027-01-11",
+      "posts": 158,
+      "status": "upcoming",
+      "days_left": 20,
+      "scraped_date": "2026-12-22"
+    },
+    {
       "title": "BPSC District Arts & Culture Officer Recruitment 2026",
       "url": "https://sarkariresult.com.cm/bpsc-district-arts-culture-officer-2026/",
       "notification_date": null,
@@ -235,14 +224,36 @@
       "scraped_date": "2026-12-22"
     },
     {
-      "title": "Coconut Development Board Various Post Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/coconut-development-various-post-2026/",
+      "title": "UPSC NDA / NA-I Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/upsc-nda-na-i-2027/",
       "notification_date": null,
-      "application_start": "2026-11-25",
-      "application_end": "2026-11-25",
-      "posts": 35,
+      "application_start": "2026-12-02",
+      "application_end": "2026-12-02",
+      "posts": 394,
       "status": "old",
-      "days_left": -27,
+      "days_left": -20,
+      "scraped_date": "2026-12-22"
+    },
+    {
+      "title": "UPSC CDS-I Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/upsc-cds-i-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-02",
+      "application_end": "2026-12-02",
+      "posts": 451,
+      "status": "old",
+      "days_left": -20,
+      "scraped_date": "2026-12-22"
+    },
+    {
+      "title": "CCL Central Coalfields Apprentice Recruitment 2026",
+      "url": "https://sarkariresult.com.cm/ccl-apprentice-2026/",
+      "notification_date": null,
+      "application_start": "2026-12-02",
+      "application_end": "2026-12-02",
+      "posts": 1181,
+      "status": "old",
+      "days_left": -20,
       "scraped_date": "2026-12-22"
     },
     {
