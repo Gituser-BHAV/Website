@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-24T05:52:19.485346",
+  "last_updated": "2026-12-24T13:25:24.923851",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
-  "total_jobs": 89,
+  "total_jobs": 88,
   "jobs": [
     {
       "title": "PSPCL Lineman Apprentice Recruitment 2026",
@@ -191,6 +191,17 @@
       "scraped_date": "2026-12-24"
     },
     {
+      "title": "Railway RRC WR Apprentice Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/rrc-wr-apprentice-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-24",
+      "application_end": "2027-01-23",
+      "posts": 6473,
+      "status": "open",
+      "days_left": 30,
+      "scraped_date": "2026-12-24"
+    },
+    {
       "title": "KSSSCI Non-Teaching Recruitment 2025",
       "url": "https://sarkariresult.com.cm/ksssci-non-teaching-online-form-2024-apply-now/",
       "notification_date": "2024-12-24",
@@ -202,14 +213,14 @@
       "scraped_date": "2026-12-24"
     },
     {
-      "title": "Rajasthan REET Recruitment 2024",
-      "url": "https://sarkariresult.com.cm/reet-recruitment-2024/",
-      "notification_date": "2024-11-25",
-      "application_start": "2024-11-01",
-      "application_end": null,
-      "posts": null,
-      "status": "open",
-      "days_left": null,
+      "title": "United Insurance UIIC Assistant Recruitment 2026",
+      "url": "https://sarkariresult.com.cm/uiic-assistant-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-26",
+      "application_end": "2027-01-14",
+      "posts": 400,
+      "status": "upcoming",
+      "days_left": 21,
       "scraped_date": "2026-12-24"
     },
     {
@@ -956,28 +967,6 @@
       "application_start": null,
       "application_end": null,
       "posts": 36,
-      "status": "unknown",
-      "days_left": null,
-      "scraped_date": "2026-12-24"
-    },
-    {
-      "title": "GAIL Senior Engineer & Officer Posts Online Form 2024",
-      "url": "https://sarkariresult.com.cm/gail-senior-engineer-officer-posts-recruitment-2024/",
-      "notification_date": null,
-      "application_start": null,
-      "application_end": null,
-      "posts": 261,
-      "status": "unknown",
-      "days_left": null,
-      "scraped_date": "2026-12-24"
-    },
-    {
-      "title": "Haryana Teacher Eligibility Test HTET Online Form 2024",
-      "url": "https://sarkariresult.com.cm/haryana-htet-online-form-2024/",
-      "notification_date": null,
-      "application_start": null,
-      "application_end": null,
-      "posts": null,
       "status": "unknown",
       "days_left": null,
       "scraped_date": "2026-12-24"
