@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-25T05:30:04.445839",
+  "last_updated": "2026-12-25T13:14:10.353567",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
-  "total_jobs": 88,
+  "total_jobs": 86,
   "jobs": [
     {
       "title": "PSPCL Lineman Apprentice Recruitment 2026",
@@ -81,6 +81,17 @@
       "scraped_date": "2026-12-25"
     },
     {
+      "title": "UPSRTC Bus Conductor Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/upsrtc-bus-conductor-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-25",
+      "application_end": "2027-01-08",
+      "posts": 4087,
+      "status": "open",
+      "days_left": 14,
+      "scraped_date": "2026-12-25"
+    },
+    {
       "title": "National Seeds NSCL Various Post Recruitment 2026",
       "url": "https://sarkariresult.com.cm/nscl-national-seeds-2026/",
       "notification_date": null,
@@ -98,6 +109,17 @@
       "application_start": "2026-12-11",
       "application_end": "2027-01-10",
       "posts": 2954,
+      "status": "open",
+      "days_left": 16,
+      "scraped_date": "2026-12-25"
+    },
+    {
+      "title": "IPPB Junior Associate / Assistant Manager Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/ippb-ja-am-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-21",
+      "application_end": "2027-01-10",
+      "posts": 285,
       "status": "open",
       "days_left": 16,
       "scraped_date": "2026-12-25"
@@ -224,6 +246,17 @@
       "scraped_date": "2026-12-25"
     },
     {
+      "title": "Indian Navy SSC Officer January 2028 Batch Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
+      "notification_date": null,
+      "application_start": "2027-01-01",
+      "application_end": "2027-02-04",
+      "posts": 270,
+      "status": "upcoming",
+      "days_left": 41,
+      "scraped_date": "2026-12-25"
+    },
+    {
       "title": "CRPF Paramedical Staff Recruitment 2027",
       "url": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
       "notification_date": null,
@@ -235,36 +268,25 @@
       "scraped_date": "2026-12-25"
     },
     {
-      "title": "UPSC NDA / NA-I Recruitment 2027",
-      "url": "https://sarkariresult.com.cm/upsc-nda-na-i-2027/",
+      "title": "Indian Army SSC Technical 69th Women October 2027 Recruitment",
+      "url": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-women-oct2027/",
       "notification_date": null,
-      "application_start": "2026-12-02",
-      "application_end": "2026-12-24",
-      "posts": 394,
-      "status": "old",
-      "days_left": -1,
+      "application_start": "2027-01-04",
+      "application_end": "2027-02-02",
+      "posts": null,
+      "status": "upcoming",
+      "days_left": 39,
       "scraped_date": "2026-12-25"
     },
     {
-      "title": "UPSC CDS-I Recruitment 2027",
-      "url": "https://sarkariresult.com.cm/upsc-cds-i-2027/",
+      "title": "Indian Army SSC Technical 69th Men October 2027 Recruitment",
+      "url": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-men-oct27/",
       "notification_date": null,
-      "application_start": "2026-12-02",
-      "application_end": "2026-12-24",
-      "posts": 451,
-      "status": "old",
-      "days_left": -1,
-      "scraped_date": "2026-12-25"
-    },
-    {
-      "title": "RBI Bank Officer Grade-A Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/rbi-officer-grade-a-2026/",
-      "notification_date": null,
-      "application_start": "2026-12-04",
-      "application_end": "2026-12-24",
-      "posts": 40,
-      "status": "old",
-      "days_left": -1,
+      "application_start": "2027-01-05",
+      "application_end": "2027-02-03",
+      "posts": null,
+      "status": "upcoming",
+      "days_left": 40,
       "scraped_date": "2026-12-25"
     },
     {
@@ -785,17 +807,6 @@
       "scraped_date": "2026-12-25"
     },
     {
-      "title": "HP High Court Shimla Recruitment 2024",
-      "url": "https://sarkariresult.com.cm/hp-high-court-shimla-various-post-online-form-2024/",
-      "notification_date": "2024-11-30",
-      "application_start": "2024-11-30",
-      "application_end": "2024-12-31",
-      "posts": 187,
-      "status": "old",
-      "days_left": -724,
-      "scraped_date": "2026-12-25"
-    },
-    {
       "title": "CGPSC State Service Exam SSE Recruitment 2024",
       "url": "https://sarkariresult.com.cm/cgpsc-state-service-exam-sse-recruitment-2024/",
       "notification_date": null,
@@ -934,39 +945,6 @@
       "application_start": null,
       "application_end": null,
       "posts": 183,
-      "status": "unknown",
-      "days_left": null,
-      "scraped_date": "2026-12-25"
-    },
-    {
-      "title": "Central Bank of India Specialist Officer (SO) Online Form 2024",
-      "url": "https://sarkariresult.com.cm/central-bank-of-india-specialist-officer-so-recruitment-2024/",
-      "notification_date": null,
-      "application_start": null,
-      "application_end": null,
-      "posts": 253,
-      "status": "unknown",
-      "days_left": null,
-      "scraped_date": "2026-12-25"
-    },
-    {
-      "title": "Rajasthan Safai Karamchari Recruitment 2024",
-      "url": "https://sarkariresult.com.cm/rajasthan-safai-karamchari-recruitment-2024/",
-      "notification_date": null,
-      "application_start": null,
-      "application_end": null,
-      "posts": 23820,
-      "status": "unknown",
-      "days_left": null,
-      "scraped_date": "2026-12-25"
-    },
-    {
-      "title": "Indian Navy 10+2 -B.Tech Cadet Entry July 2025 Online Form",
-      "url": "https://sarkariresult.com.cm/indian-navy-102-b-tech-cadet-entry-july-2025/",
-      "notification_date": null,
-      "application_start": null,
-      "application_end": null,
-      "posts": 36,
       "status": "unknown",
       "days_left": null,
       "scraped_date": "2026-12-25"
