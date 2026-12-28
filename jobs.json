@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T07:49:22.713134",
+  "last_updated": "2026-12-28T18:41:53.127350",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
   "total_jobs": 88,
   "jobs": [
@@ -114,6 +114,17 @@
       "scraped_date": "2026-12-28"
     },
     {
+      "title": "LIC HFL Junior Assistant Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/lic-hfl-junior-assistant-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-26",
+      "application_end": "2027-01-10",
+      "posts": 16,
+      "status": "open",
+      "days_left": 13,
+      "scraped_date": "2026-12-28"
+    },
+    {
       "title": "IPPB Junior Associate / Assistant Manager Recruitment 2027",
       "url": "https://sarkariresult.com.cm/ippb-ja-am-2027/",
       "notification_date": null,
@@ -155,6 +166,17 @@
       "posts": 158,
       "status": "open",
       "days_left": 14,
+      "scraped_date": "2026-12-28"
+    },
+    {
+      "title": "OICL Administrative Officer Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/oicl-administrative-officer-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-26",
+      "application_end": "2027-01-12",
+      "posts": 596,
+      "status": "open",
+      "days_left": 15,
       "scraped_date": "2026-12-28"
     },
     {
@@ -818,17 +840,6 @@
       "scraped_date": "2026-12-28"
     },
     {
-      "title": "HP High Court Shimla Recruitment 2024",
-      "url": "https://sarkariresult.com.cm/hp-high-court-shimla-various-post-online-form-2024/",
-      "notification_date": "2024-11-30",
-      "application_start": "2024-11-30",
-      "application_end": "2024-12-31",
-      "posts": 187,
-      "status": "old",
-      "days_left": -727,
-      "scraped_date": "2026-12-28"
-    },
-    {
       "title": "CGPSC State Service Exam SSE Recruitment 2024",
       "url": "https://sarkariresult.com.cm/cgpsc-state-service-exam-sse-recruitment-2024/",
       "notification_date": null,
@@ -956,17 +967,6 @@
       "application_start": null,
       "application_end": null,
       "posts": 183,
-      "status": "unknown",
-      "days_left": null,
-      "scraped_date": "2026-12-28"
-    },
-    {
-      "title": "Central Bank of India Specialist Officer (SO) Online Form 2024",
-      "url": "https://sarkariresult.com.cm/central-bank-of-india-specialist-officer-so-recruitment-2024/",
-      "notification_date": null,
-      "application_start": null,
-      "application_end": null,
-      "posts": 253,
       "status": "unknown",
       "days_left": null,
       "scraped_date": "2026-12-28"
