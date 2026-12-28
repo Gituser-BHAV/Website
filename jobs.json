@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-28T00:41:52.506617",
+  "last_updated": "2026-12-28T07:49:22.713134",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
-  "total_jobs": 86,
+  "total_jobs": 88,
   "jobs": [
     {
       "title": "PSPCL Lineman Apprentice Recruitment 2026",
@@ -56,17 +56,6 @@
       "posts": 200,
       "status": "critical",
       "days_left": 3,
-      "scraped_date": "2026-12-28"
-    },
-    {
-      "title": "Railway RRB Group D Recruitment 2027",
-      "url": "https://sarkariresult.com.cm/rrb-group-d-2027/",
-      "notification_date": null,
-      "application_start": null,
-      "application_end": "2027-01-01",
-      "posts": 35600,
-      "status": "critical",
-      "days_left": 4,
       "scraped_date": "2026-12-28"
     },
     {
@@ -147,23 +136,23 @@
       "scraped_date": "2026-12-28"
     },
     {
-      "title": "NABARD Assistant Manager Grade-A Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/nabard-assistant-manager-2027/",
-      "notification_date": null,
-      "application_start": "2026-12-23",
-      "application_end": "2027-01-11",
-      "posts": 158,
-      "status": "open",
-      "days_left": 14,
-      "scraped_date": "2026-12-28"
-    },
-    {
       "title": "Indian Navy 10+2 B.Tech Cadet Entry July 2027 Recruitment",
       "url": "https://sarkariresult.com.cm/indian-navy-102-b-tech-july-2027/",
       "notification_date": null,
       "application_start": "2026-12-18",
       "application_end": "2027-01-11",
       "posts": 60,
+      "status": "open",
+      "days_left": 14,
+      "scraped_date": "2026-12-28"
+    },
+    {
+      "title": "NABARD Assistant Manager Grade-A Recruitment 2026",
+      "url": "https://sarkariresult.com.cm/nabard-assistant-manager-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-23",
+      "application_end": "2027-01-11",
+      "posts": 158,
       "status": "open",
       "days_left": 14,
       "scraped_date": "2026-12-28"
@@ -257,17 +246,6 @@
       "scraped_date": "2026-12-28"
     },
     {
-      "title": "Indian Navy SSC Officer January 2028 Batch Recruitment 2027",
-      "url": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
-      "notification_date": null,
-      "application_start": "2027-01-01",
-      "application_end": "2027-02-04",
-      "posts": 270,
-      "status": "upcoming",
-      "days_left": 38,
-      "scraped_date": "2026-12-28"
-    },
-    {
       "title": "CRPF Paramedical Staff Recruitment 2027",
       "url": "https://sarkariresult.com.cm/crpf-paramedical-staff-2027/",
       "notification_date": null,
@@ -279,6 +257,17 @@
       "scraped_date": "2026-12-28"
     },
     {
+      "title": "Indian Navy SSC Officer January 2028 Batch Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/indian-navy-ssc-officer-january-2028-batch/",
+      "notification_date": null,
+      "application_start": "2027-01-01",
+      "application_end": "2027-02-04",
+      "posts": 270,
+      "status": "upcoming",
+      "days_left": 38,
+      "scraped_date": "2026-12-28"
+    },
+    {
       "title": "Indian Army SSC Technical 69th Women October 2027 Recruitment",
       "url": "https://sarkariresult.com.cm/indian-army-ssc-technical-69th-women-oct2027/",
       "notification_date": null,
@@ -287,6 +276,17 @@
       "posts": null,
       "status": "upcoming",
       "days_left": 36,
+      "scraped_date": "2026-12-28"
+    },
+    {
+      "title": "Railway RRB Group D Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/rrb-group-d-2027/",
+      "notification_date": null,
+      "application_start": "2027-01-05",
+      "application_end": "2027-02-03",
+      "posts": 35600,
+      "status": "upcoming",
+      "days_left": 37,
       "scraped_date": "2026-12-28"
     },
     {
@@ -818,6 +818,17 @@
       "scraped_date": "2026-12-28"
     },
     {
+      "title": "HP High Court Shimla Recruitment 2024",
+      "url": "https://sarkariresult.com.cm/hp-high-court-shimla-various-post-online-form-2024/",
+      "notification_date": "2024-11-30",
+      "application_start": "2024-11-30",
+      "application_end": "2024-12-31",
+      "posts": 187,
+      "status": "old",
+      "days_left": -727,
+      "scraped_date": "2026-12-28"
+    },
+    {
       "title": "CGPSC State Service Exam SSE Recruitment 2024",
       "url": "https://sarkariresult.com.cm/cgpsc-state-service-exam-sse-recruitment-2024/",
       "notification_date": null,
@@ -945,6 +956,17 @@
       "application_start": null,
       "application_end": null,
       "posts": 183,
+      "status": "unknown",
+      "days_left": null,
+      "scraped_date": "2026-12-28"
+    },
+    {
+      "title": "Central Bank of India Specialist Officer (SO) Online Form 2024",
+      "url": "https://sarkariresult.com.cm/central-bank-of-india-specialist-officer-so-recruitment-2024/",
+      "notification_date": null,
+      "application_start": null,
+      "application_end": null,
+      "posts": 253,
       "status": "unknown",
       "days_left": null,
       "scraped_date": "2026-12-28"
