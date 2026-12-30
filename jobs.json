@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-30T07:41:36.133411",
+  "last_updated": "2026-12-30T15:51:10.473750",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
-  "total_jobs": 88,
+  "total_jobs": 86,
   "jobs": [
     {
       "title": "ASRB ICAR Technical Assistant Recruitment 2026",
@@ -48,6 +48,17 @@
       "scraped_date": "2026-12-30"
     },
     {
+      "title": "LIC HFL Junior Assistant Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/lic-hfl-junior-assistant-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-26",
+      "application_end": "2027-01-04",
+      "posts": 16,
+      "status": "critical",
+      "days_left": 5,
+      "scraped_date": "2026-12-30"
+    },
+    {
       "title": "UKSSSC Draughtsman & Other Post Recruitment 2026",
       "url": "https://sarkariresult.com.cm/uksssc-draughtsman-other-post-2026/",
       "notification_date": null,
@@ -87,17 +98,6 @@
       "application_start": "2026-12-11",
       "application_end": "2027-01-10",
       "posts": 2954,
-      "status": "open",
-      "days_left": 11,
-      "scraped_date": "2026-12-30"
-    },
-    {
-      "title": "LIC HFL Junior Assistant Recruitment 2027",
-      "url": "https://sarkariresult.com.cm/lic-hfl-junior-assistant-2027/",
-      "notification_date": null,
-      "application_start": "2026-12-26",
-      "application_end": "2027-01-10",
-      "posts": 16,
       "status": "open",
       "days_left": 11,
       "scraped_date": "2026-12-30"
@@ -235,6 +235,17 @@
       "scraped_date": "2026-12-30"
     },
     {
+      "title": "Railway RRC SER Apprentice Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/rrc-ser-apprentice-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-30",
+      "application_end": "2027-01-29",
+      "posts": 3565,
+      "status": "open",
+      "days_left": 30,
+      "scraped_date": "2026-12-30"
+    },
+    {
       "title": "KSSSCI Non-Teaching Recruitment 2025",
       "url": "https://sarkariresult.com.cm/ksssci-non-teaching-online-form-2024-apply-now/",
       "notification_date": "2024-12-24",
@@ -298,17 +309,6 @@
       "posts": null,
       "status": "upcoming",
       "days_left": 35,
-      "scraped_date": "2026-12-30"
-    },
-    {
-      "title": "PSPCL Lineman Apprentice Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/pspcl-lineman-apprentice-2026/",
-      "notification_date": null,
-      "application_start": "2026-12-01",
-      "application_end": "2026-12-29",
-      "posts": 2500,
-      "status": "old",
-      "days_left": -1,
       "scraped_date": "2026-12-30"
     },
     {
@@ -837,28 +837,6 @@
       "posts": 62,
       "status": "old",
       "days_left": -717,
-      "scraped_date": "2026-12-30"
-    },
-    {
-      "title": "CGPSC State Service Exam SSE Recruitment 2024",
-      "url": "https://sarkariresult.com.cm/cgpsc-state-service-exam-sse-recruitment-2024/",
-      "notification_date": null,
-      "application_start": "2024-12-01",
-      "application_end": "2024-12-30",
-      "posts": 246,
-      "status": "old",
-      "days_left": -730,
-      "scraped_date": "2026-12-30"
-    },
-    {
-      "title": "CUH Haryana Non Teaching Recruitment 2024",
-      "url": "https://sarkariresult.com.cm/cuh-haryana-non-teaching-online-form-2024/",
-      "notification_date": "2024-11-29",
-      "application_start": null,
-      "application_end": "2024-12-28",
-      "posts": 20,
-      "status": "old",
-      "days_left": -732,
       "scraped_date": "2026-12-30"
     },
     {
