@@ -1,19 +1,8 @@
 {
-  "last_updated": "2026-12-30T00:11:22.249308",
+  "last_updated": "2026-12-30T07:41:36.133411",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
   "total_jobs": 88,
   "jobs": [
-    {
-      "title": "UKSSSC Constable Various Post Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/uksssc-police-constable-2026/",
-      "notification_date": null,
-      "application_start": "2026-12-08",
-      "application_end": "2026-12-30",
-      "posts": 1694,
-      "status": "critical",
-      "days_left": 0,
-      "scraped_date": "2026-12-30"
-    },
     {
       "title": "ASRB ICAR Technical Assistant Recruitment 2026",
       "url": "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/",
@@ -316,10 +305,21 @@
       "url": "https://sarkariresult.com.cm/pspcl-lineman-apprentice-2026/",
       "notification_date": null,
       "application_start": "2026-12-01",
-      "application_end": "2026-12-01",
+      "application_end": "2026-12-29",
       "posts": 2500,
       "status": "old",
-      "days_left": -29,
+      "days_left": -1,
+      "scraped_date": "2026-12-30"
+    },
+    {
+      "title": "UKSSSC Constable Various Post Recruitment 2026",
+      "url": "https://sarkariresult.com.cm/uksssc-police-constable-2026/",
+      "notification_date": null,
+      "application_start": "2026-12-08",
+      "application_end": "2026-12-08",
+      "posts": 1694,
+      "status": "old",
+      "days_left": -22,
       "scraped_date": "2026-12-30"
     },
     {
