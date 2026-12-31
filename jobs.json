@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T10:19:15.525433",
+  "last_updated": "2026-12-31T18:28:50.157777",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
   "total_jobs": 88,
   "jobs": [
@@ -133,6 +133,17 @@
       "posts": 147,
       "status": "open",
       "days_left": 12,
+      "scraped_date": "2026-12-31"
+    },
+    {
+      "title": "Bank of Maharashtra Generalist Officer Recruitment 2026",
+      "url": "https://sarkariresult.com.cm/bank-of-maharashtra-generalist-officer-2026/",
+      "notification_date": null,
+      "application_start": "2026-12-16",
+      "application_end": "2027-01-14",
+      "posts": 500,
+      "status": "open",
+      "days_left": 14,
       "scraped_date": "2026-12-31"
     },
     {
@@ -276,17 +287,6 @@
       "posts": null,
       "status": "upcoming",
       "days_left": 34,
-      "scraped_date": "2026-12-31"
-    },
-    {
-      "title": "Bank of Maharashtra Generalist Officer Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/bank-of-maharashtra-generalist-officer-2026/",
-      "notification_date": null,
-      "application_start": "2026-12-16",
-      "application_end": "2026-12-16",
-      "posts": 500,
-      "status": "old",
-      "days_left": -15,
       "scraped_date": "2026-12-31"
     },
     {
