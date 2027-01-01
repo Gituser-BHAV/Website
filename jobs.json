@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T00:04:06.351498",
+  "last_updated": "2027-01-01T07:55:37.545718",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
   "total_jobs": 88,
   "jobs": [
@@ -294,10 +294,10 @@
       "url": "https://sarkariresult.com.cm/uksssc-si-other-post-2026/",
       "notification_date": null,
       "application_start": "2026-12-01",
-      "application_end": "2026-12-01",
+      "application_end": "2026-12-31",
       "posts": 200,
       "status": "old",
-      "days_left": -31,
+      "days_left": -1,
       "scraped_date": "2027-01-01"
     },
     {
@@ -305,10 +305,10 @@
       "url": "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/",
       "notification_date": null,
       "application_start": "2026-11-18",
-      "application_end": "2026-11-18",
+      "application_end": "2026-12-31",
       "posts": 1393,
       "status": "old",
-      "days_left": -44,
+      "days_left": -1,
       "scraped_date": "2027-01-01"
     },
     {
