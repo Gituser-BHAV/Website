@@ -1,7 +1,7 @@
 {
-  "last_updated": "2027-01-02T03:08:45.278006",
+  "last_updated": "2027-01-02T11:09:29.502916",
   "source": "https://sarkariresult.com.cm/latest-jobs/",
-  "total_jobs": 88,
+  "total_jobs": 87,
   "jobs": [
     {
       "title": "UP Police SI Recruitment 2026",
@@ -169,6 +169,28 @@
       "scraped_date": "2027-01-02"
     },
     {
+      "title": "UKPSC Assistant Engineer Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/ukpsc-assistant-engineer-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-30",
+      "application_end": "2027-01-19",
+      "posts": 198,
+      "status": "open",
+      "days_left": 17,
+      "scraped_date": "2027-01-02"
+    },
+    {
+      "title": "UKPSC Junior Engineer Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/ukpsc-junior-engineer-2027/",
+      "notification_date": null,
+      "application_start": "2026-12-30",
+      "application_end": "2027-01-19",
+      "posts": 289,
+      "status": "open",
+      "days_left": 17,
+      "scraped_date": "2027-01-02"
+    },
+    {
       "title": "RRC ER Apprentice Recruitment 2026",
       "url": "https://sarkariresult.com.cm/rrc-er-apprentice-2026/",
       "notification_date": null,
@@ -290,25 +312,25 @@
       "scraped_date": "2027-01-02"
     },
     {
-      "title": "UKSSSC SI & Other Post Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/uksssc-si-other-post-2026/",
+      "title": "DSSSB Group B, C Various Post Recruitment 2027",
+      "url": "https://sarkariresult.com.cm/dsssb-group-b-c-various-post-2027/",
       "notification_date": null,
-      "application_start": "2026-12-01",
-      "application_end": "2026-12-31",
-      "posts": 200,
-      "status": "old",
-      "days_left": -2,
+      "application_start": "2027-01-07",
+      "application_end": "2027-02-05",
+      "posts": 1994,
+      "status": "upcoming",
+      "days_left": 34,
       "scraped_date": "2027-01-02"
     },
     {
-      "title": "ASRB ICAR Technical Assistant Recruitment 2026",
-      "url": "https://sarkariresult.com.cm/asrb-icar-technical-assistant-2026/",
+      "title": "Indian Airforce Group-Y / Medical Assistant Airmen Intake 01/2028 Recruitment",
+      "url": "https://sarkariresult.com.cm/indian-airforce-group-y-medical-assistant-airmen-intake-01-2028/",
       "notification_date": null,
-      "application_start": "2026-11-18",
-      "application_end": "2026-12-31",
-      "posts": 1393,
-      "status": "old",
-      "days_left": -2,
+      "application_start": "2027-01-12",
+      "application_end": "2027-02-01",
+      "posts": null,
+      "status": "upcoming",
+      "days_left": 30,
       "scraped_date": "2027-01-02"
     },
     {
@@ -826,39 +848,6 @@
       "posts": 62,
       "status": "old",
       "days_left": -720,
-      "scraped_date": "2027-01-02"
-    },
-    {
-      "title": "HP High Court Shimla Recruitment 2024",
-      "url": "https://sarkariresult.com.cm/hp-high-court-shimla-various-post-online-form-2024/",
-      "notification_date": "2024-11-30",
-      "application_start": "2024-11-30",
-      "application_end": "2024-12-31",
-      "posts": 187,
-      "status": "old",
-      "days_left": -732,
-      "scraped_date": "2027-01-02"
-    },
-    {
-      "title": "CGPSC State Service Exam SSE Recruitment 2024",
-      "url": "https://sarkariresult.com.cm/cgpsc-state-service-exam-sse-recruitment-2024/",
-      "notification_date": null,
-      "application_start": "2024-12-01",
-      "application_end": "2024-12-30",
-      "posts": 246,
-      "status": "old",
-      "days_left": -733,
-      "scraped_date": "2027-01-02"
-    },
-    {
-      "title": "CUH Haryana Non Teaching Recruitment 2024",
-      "url": "https://sarkariresult.com.cm/cuh-haryana-non-teaching-online-form-2024/",
-      "notification_date": "2024-11-29",
-      "application_start": null,
-      "application_end": "2024-12-28",
-      "posts": 20,
-      "status": "old",
-      "days_left": -735,
       "scraped_date": "2027-01-02"
     },
     {
